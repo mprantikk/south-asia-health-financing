@@ -1,6 +1,6 @@
 # Health financing benchmark: Bangladesh vs South Asia
 
-_Generated automatically from World Bank open data · fetched 2026-11-26 · 1,446 values, 11 countries/aggregates, 6 indicators_
+_Generated automatically from World Bank open data · fetched 2026-12-01 · 1,446 values, 11 countries/aggregates, 6 indicators_
 
 ## Key findings
 

@@ -14,7 +14,7 @@
 - Government pays only **14%** of health spending (South Asia median 35%), which is the other side of the same coin.
 - Total health spending is **US$54 per person** (2.2% of GDP), rank 7 of 8 in South Asia.
 
-_Data fetched 2026-11-26._
+_Data fetched 2026-12-01._
 <!-- KEY-NUMBERS:END -->
 
 Full scorecard and charts: **[REPORT.md](REPORT.md)**
