@@ -1,3 +1,5 @@
+<p align="right"><a href="https://mprantikk.github.io/"><img src=".github/mp-mark.svg" alt="MP logo, Masud Parvej" height="36"></a></p>
+
 # Health Financing Benchmark: Bangladesh vs South Asia
 
 [![CI](https://github.com/mprantikk/south-asia-health-financing/actions/workflows/ci.yml/badge.svg)](https://github.com/mprantikk/south-asia-health-financing/actions/workflows/ci.yml)
